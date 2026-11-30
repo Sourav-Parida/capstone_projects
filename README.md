@@ -11,7 +11,7 @@ A collection of Jupyter notebooks covering machine learning, deep learning, gene
 | [Day 22](day22_capstone.ipynb) | Energy-demand forecasting | Generates hourly demand data and compares a seasonal-naive baseline, an LSTM and an LSTM with self-attention for 24-hour forecasts. |
 | [Day 26](day26_capstone.ipynb) | Customer-feedback intelligence | Uses an embedded feedback dataset for a TF-IDF sentiment baseline, semantic search, summarization, topic labeling and a text dashboard. |
 | [Day 31](day31_capstone.ipynb) | Creative studio | Explores image generation and editing, captioning, CLIP-based image search, provenance and a bias probe. |
-| [Day 34](day34_capstone.ipynb) | Document Q&A assistant | Builds a RAG pipeline over an embedded fictional handbook and compares dense retrieval with metadata filtering, query expansion and reranking. |
+| [Day 34](day34_capstone.ipynb) | Document Q&A assistant | Builds a RAG pipeline over an embedded fictional handbook and compares dense retrieval with metadata filtering, query expansion and reranking. | 
 
 ## Getting started
 
