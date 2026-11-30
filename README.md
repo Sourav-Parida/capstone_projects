@@ -1,27 +1,29 @@
-# Learnlytica capstone projects
+﻿# Learnlytica Capstone Projects
 
-Jupyter notebooks for the GenAI and MLOps course. Run notebooks from top to bottom in a Python environment with the libraries and model weights described inside each notebook. GPU resources may be needed for practical image generation. Model downloads require internet access unless already cached; check model licenses and availability before running.
+A collection of Jupyter notebooks covering machine learning, deep learning, generative AI and retrieval-augmented generation. Each notebook contains a self-contained project workflow, from data preparation through evaluation and reflection.
 
-## Existing projects
+## Projects
 
-- [Day 16 — Customer churn prediction](day16_capstone.ipynb): a tabular machine-learning workflow with feature engineering and model evaluation.
-- [Day 20 — Image classification](day20_capstone.ipynb): a CNN and transfer-learning workflow using CIFAR-10.
-- [Day 22 — Energy-demand forecasting](day22_capstone.ipynb): sequence modeling and attention for forecasting.
-
-## Days 23–33
-
-| Day | Course focus | Capstone status |
+| Notebook | Project | What it covers |
 | --- | --- | --- |
-| 23 | Generative models and GANs | No capstone mini-project listed; incremental project lab available. |
-| 24 | NLP and word embeddings | No capstone mini-project listed; incremental project lab available. |
-| 25 | Transformers and BERT | No capstone mini-project listed; incremental project lab available. |
-| 26 | Large language models | [Customer-feedback intelligence pipeline](day26_capstone.ipynb): TF-IDF sentiment baseline, semantic search, summarization, topic labels and a text dashboard. |
-| 27 | Diffusion and image generation | No capstone mini-project listed; incremental project lab available. |
-| 28 | Image and video generation | No capstone mini-project listed; incremental project lab available. |
-| 29 | Milestone assessment | Assessment only; no capstone mini-project listed. |
-| 30 | Multimodal generative AI | No capstone mini-project listed. |
-| 31 | Applied generative AI and ethics | [Creative studio](day31_capstone.ipynb): image generation and editing, captioning, CLIP search, provenance and a bias probe. |
-| 32 | Retrieval-augmented generation foundations | No capstone mini-project listed; incremental project lab available. |
-| 33 | Building and optimizing RAG | No capstone mini-project listed; incremental project lab and RAG assignments available. |
+| [Day 16](day16_capstone.ipynb) | Customer churn prediction | Generates synthetic telecom data, checks for leakage, compares classifiers, tunes Gradient Boosting, selects a decision threshold and interprets the model. |
+| [Day 20](day20_capstone.ipynb) | Image classification | Compares a CNN trained from scratch with MobileNetV2 feature extraction and fine-tuning on CIFAR-10, with per-class evaluation and Grad-CAM. |
+| [Day 22](day22_capstone.ipynb) | Energy-demand forecasting | Generates hourly demand data and compares a seasonal-naive baseline, an LSTM and an LSTM with self-attention for 24-hour forecasts. |
+| [Day 26](day26_capstone.ipynb) | Customer-feedback intelligence | Uses an embedded feedback dataset for a TF-IDF sentiment baseline, semantic search, summarization, topic labeling and a text dashboard. |
+| [Day 31](day31_capstone.ipynb) | Creative studio | Explores image generation and editing, captioning, CLIP-based image search, provenance and a bias probe. |
+| [Day 34](day34_capstone.ipynb) | Document Q&A assistant | Builds a RAG pipeline over an embedded fictional handbook and compares dense retrieval with metadata filtering, query expansion and reranking. |
 
-The Day 26 dataset is embedded in the notebook. The classical baseline was executed locally and scored 5/12 on its held-out split; this small sample is not a reliable production estimate. The embedding and language-model cells have not been executed locally because their dependencies and weights are unavailable. Day 31 has passed notebook-format and Python syntax checks, but its model cells and generated image artifacts have not been executed locally. Run both notebooks in the course environment and update the reflections with observed outputs before submission. The Day 31 course model identifiers may change or require access approval; consult the model providers if a download fails.
+## Getting started
+
+Open a notebook in Jupyter Notebook or JupyterLab and run its cells in order. Install the libraries required by the project:
+
+- **Day 16:** NumPy, pandas, Matplotlib and scikit-learn.
+- **Day 20:** NumPy, Matplotlib, scikit-learn and TensorFlow. The offline setup expects CIFAR-10 and ImageNet MobileNetV2 weights in the Keras cache. The notebook saves `day20_best.keras`.
+- **Day 22:** NumPy, Matplotlib and TensorFlow. The notebook generates its own data and saves trained models.
+- **Day 26:** NumPy, pandas, scikit-learn, sentence-transformers and transformers, along with the specified model weights.
+- **Day 31:** PyTorch, NumPy, Pillow, diffusers and transformers, along with the specified model weights. A GPU is recommended for image generation.
+- **Day 34:** NumPy, PyTorch, transformers, sentence-transformers and sentencepiece. Running the reflection cell can create `day34_capstone_measured.ipynb` with the measured comparison.
+
+Model weights and datasets may require internet access if they are not already cached. Check model availability and licenses before use. The notebooks currently have no saved execution counts; run them in a suitable environment to produce and review outputs.
+
+The datasets and evaluations in several projects are small or synthetic. In particular, Day 26's locally executed sentiment baseline scored 5 out of 12 on its held-out split, and Day 34 evaluates six questions. These examples are educational and do not establish production performance.
